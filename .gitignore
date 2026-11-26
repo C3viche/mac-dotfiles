@@ -1,6 +1,7 @@
 /config/.config/zed
 /config/.config/coc
 /config/.config/raycast
+/config/.config/alacritty/
 
 /scripts/.env
 

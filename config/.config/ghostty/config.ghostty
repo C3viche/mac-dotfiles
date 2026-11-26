@@ -1,0 +1,26 @@
+# Theme (Matches your selected Catppuccin Macchiato flavour)
+theme = "Catppuccin Macchiato"
+
+# Fixed theme casing matching the updated Ghostty theme names
+
+# Font Settings
+font-family = "SFMono Nerd Font"
+font-size = 15.0
+font-thicken = true
+
+# Window Customization
+background-opacity = 0.75
+background-blur = 20
+window-padding-x = 18
+window-padding-y = 18
+
+# Window Decorations (Matches "buttonless" to keep a clean look)
+window-decoration = true
+macos-titlebar-style = "hidden"
+
+# Shell
+command = /bin/zsh --login
+
+# Keybindings
+# Maps Shift+Enter to send the escape sequence \u001B\r (C-[ CR)
+keybind = shift+enter=text:\x1b\r
