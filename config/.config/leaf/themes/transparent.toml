@@ -1,0 +1,63 @@
+[ui]
+content_bg = "reset"
+toc_bg = "reset"
+status_bg = "reset"
+
+# Status bar & active UI accents
+status_brand_fg = "#1e1e2e"
+status_brand_bg = "#cba6f7"
+status_filename_fg = "#cdd6f4"
+status_filename_bg = "#313244"
+status_search_fg = "#f9e2af"
+status_search_bg = "#313244"
+status_shortcut_fg = "#bac2de"
+status_separator = "#9399b2"
+status_dot_fg = "#9399b2"
+status_percent_fg = "#89dceb"
+scrollbar_hover = "#cba6f7"
+
+# Table of Contents highlights
+toc_accent = "#cba6f7"
+toc_active_bg = "#313244"
+toc_hover_fg = "#f5c2e7"
+
+[markdown]
+# Text highlights (==highlighted text==)
+mark_fg = "#1e1e2e"
+mark_bg = "#f5c2e7"
+
+# Search highlights (Ctrl+F / /)
+search_highlight_bg = "#45475a"
+search_match_bg = "#f9e2af"
+
+# Headings, inline code & links
+heading_1 = "#cba6f7"
+heading_2 = "#89b4fa"
+heading_3 = "#94e2d5"
+heading_4 = "#fab387"
+
+# Code block outlines, line-number dividers, and language tags
+inline_code_bg = "#313244"
+inline_code_fg = "#a6e3a1"
+code_frame = "#94a3b8"
+code_gutter = "#94a3b8"
+code_label = "#cbd5e1"
+
+link_icon = "#89dceb"
+link_text = "#89dceb"
+link_hover = "#f5c2e7"
+
+# GitHub-style callouts ([!NOTE], [!TIP], etc.)
+alert_note = "#89b4fa"
+alert_tip = "#a6e3a1"
+alert_important = "#cba6f7"
+alert_warning = "#f9e2af"
+alert_caution = "#f38ba8"
+
+# Lighten the table borders so they stand out cleanly on blur
+table_border = "#94a3b8"
+table_separator = "#94a3b8"
+table_header_fg = "#f8fafc"
+table_header_bg = "reset"
+
+
