@@ -1,18 +1,18 @@
-/config/.config/zed
-/config/.config/coc
-/config/.config/raycast
-/config/.config/alacritty/
-/config/.config/swarm-tools/
-/config/.config/wireshark/
-/config/.config/Trimble/
-/config/.config/agents/
-/config/.config/crush/
-/config/.config/opencode/
-/config/.config/goose/
-config/.config/jgit/
-/config/.config/gws/
-/config/.config/gh/*
-!/config/.config/gh/config.yml
+/config/zed
+/config/coc
+/config/raycast
+/config/alacritty/
+/config/swarm-tools/
+/config/wireshark/
+/config/Trimble/
+/config/agents/
+/config/crush/
+/config/opencode/
+/config/goose/
+config/jgit/
+/config/gws/
+/config/gh/*
+!/config/gh/config.yml
 
 /scripts/.env
 

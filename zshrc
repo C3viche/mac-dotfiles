@@ -16,7 +16,7 @@ neofetch
 
 # Aliases
 alias nosleep=caffeinate -t 360000
-alias lsalias="grep -in --color -e '^alias\s+*' ~/.dotfiles/zsh/.zshrc | sed 's/alias //' | grep --color -e ':[a-z][a-z0-9]*'"
+alias lsalias="grep -in --color -e '^alias\s+*' ~/.dotfiles/zshrc | sed 's/alias //' | grep --color -e ':[a-z][a-z0-9]*'"
 rmount() {
     mkdir -p "$2"
     nohup sshfs "$1:" "$2" \
