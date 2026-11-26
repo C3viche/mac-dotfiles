@@ -12,7 +12,7 @@ export PATH
 eval "$(starship init zsh)"
 
 # Commands to start at init
-neofetch
+fastfetch
 
 # Aliases
 alias nosleep=caffeinate -t 360000
