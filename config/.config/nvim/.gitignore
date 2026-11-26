@@ -1,0 +1,15 @@
+tags
+test.sh
+.luarc.json
+nvim
+
+spell/
+
+# Keep nvim-pack-lock.json tracked to reproduce plugin versions.
+
+# Upstream project material, not needed for the personal configuration.
+/.github/
+/README.md
+/doc/
+
+.DS_Store
