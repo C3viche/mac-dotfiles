@@ -1,0 +1,5 @@
+# For mapping out unfamiliar codebases quickly without prompts or edits
+model_reasoning_effort = "low"
+sandbox_mode = "read-only"
+approval_policy = "never"
+

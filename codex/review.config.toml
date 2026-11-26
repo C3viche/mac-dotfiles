@@ -1,0 +1,6 @@
+# For reviewing PRs and no accidental file diffs
+model_reasoning_effort = "xhigh"
+model_verbosity = "medium"
+sandbox_mode = "read-only"
+approval_policy = "never"
+

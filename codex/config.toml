@@ -1,0 +1,36 @@
+# Leave `model` unset to use your account's current default, or pin one explicitly:
+model = "gpt-6.1-sol"
+model_reasoning_effort = "medium"
+model_verbosity = "low"
+approval_policy = "on-request"
+sandbox_mode = "workspace-write"
+web_search = "live"
+
+# Pick up existing repo docs automatically without duplicating into AGENTS.md
+project_doc_fallback_filenames = ["CLAUDE.md", "CONTRIBUTING.md"]
+
+# macOS desktop alert when a long turn finishes or blocks on approval
+# (Remove or swap for `notify = ["printf", "\\a"]` on Linux/headless SSH)
+notify = ["osascript", "-e", "display notification \"Codex needs attention\" with title \"Codex CLI\""]
+
+[sandbox_workspace_write]
+# Keep outbound network off globally; override in trusted repo `.codex/config.toml` when needed
+network_access = false
+
+[shell_environment_policy]
+# Prevent exported API keys, cloud tokens, or SSH agent vars from leaking into subprocesses
+include_only = ["PATH", "HOME", "USER", "SHELL", "LANG", "TERM"]
+
+[projects."/Users/crisemble/Code/*"]
+trust_level = "trusted"
+
+[projects."/Users/crisemble/.dotfiles"]
+trust_level = "trusted"
+
+[tui]
+screen_reader_detection_done = true
+
+[tui.model_availability_nux]
+"gpt-6.1-sol" = 1
+
+
