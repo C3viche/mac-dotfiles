@@ -2,6 +2,17 @@
 /config/.config/coc
 /config/.config/raycast
 /config/.config/alacritty/
+/config/.config/swarm-tools/
+/config/.config/wireshark/
+/config/.config/Trimble/
+/config/.config/agents/
+/config/.config/crush/
+/config/.config/opencode/
+/config/.config/goose/
+config/.config/jgit/
+/config/.config/gws/
+/config/.config/gh/*
+!/config/.config/gh/config.yml
 
 /scripts/.env
 
